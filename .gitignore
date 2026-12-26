@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+data/
+models/
+.DS_Store
+
+.env
+.streamlit/secrets.toml
